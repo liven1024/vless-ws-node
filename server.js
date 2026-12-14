@@ -14,7 +14,7 @@ function buildNodes(req) {
   const sg = (process.env.SG_DOMAIN || '').trim();
   if (us && sg) {
     return [
-      { name: '美国-加利福尼亚', domain: us },
+      { name: '美国俄勒冈', domain: us },
       { name: '新加坡', domain: sg },
     ];
   }
